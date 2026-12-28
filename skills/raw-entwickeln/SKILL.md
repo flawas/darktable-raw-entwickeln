@@ -149,15 +149,15 @@ Für Menschen, Stadt, Architektur, Autos, Sport, Details.
 - Wärmer und sandiger statt Petrol: `shadows_C 0.004`, `shadows_H 70`, `midtones_C 0.004`, `midtones_H 65`, `highlights_C 0.028`, `sat_blue 0.6`, `sat_cyan 0.6`.
 - Grauer Himmel: `highlights_C` senken, sonst wirkt er schmutzig gelb.
 
-### Looks nach eigenen Vorlagen (Island-Reise)
+### Weitere Farblooks
 
-Abgeleitet aus in Lightroom bearbeiteten Fotos im Ordner `~/Downloads/Island JTC Tour August`. Ist der Ordner vorhanden, zum Vergleich ein bis zwei passende Bilder daraus ansehen, nur lesen. Die Werte wurden je an einem RAW nachgebaut und danach an 20 Bildern auf eine alltagstaugliche Stärke zurückgenommen. Kommt ein Motiv der Vorlage sehr nahe (trübes Licht, Gletscher, Eis mit roten Jacken), darf der Look kräftiger sein. Bei sonnigem Gras und blauem Himmel besonders auf senfgelbes Grün und übersättigtes Blau achten. `exposure` ist pro Bild neu zu bestimmen; die Zahl nennt nur den Testwert. Dazu kommen wie üblich `denoiseprofile`, `lens`, `sharpen` und `bilat` (`detail 0.3`).
+Die Werte sind Startwerte. Bei trübem Licht, Gletschern oder Eis mit roten Jacken darf der Look kräftiger sein. Bei sonnigem Gras und blauem Himmel besonders auf senfgelbes Grün und übersättigtes Blau achten. `exposure` ist pro Bild neu zu bestimmen; die Zahl ist nur ein Anhaltspunkt. Dazu kommen wie üblich `denoiseprofile`, `lens`, `sharpen` und `bilat` (`detail 0.3`).
 
 **`herbst`** – goldenes Moos, Rost und Ocker, gedämpftes Blau, tiefe Schwarztöne, heller cremiger Himmel. Für Moos, Schluchten, Wanderer in kräftigen Jacken, trübes Licht.
 
 | Modul | Werte |
 |---|---|
-| `exposure` | Test 1.05 |
+| `exposure` | etwa 1.05 |
 | `sigmoid` | `middle_grey_contrast 1.82`, `contrast_skewness -0.15`, `display_black_target 0.02` |
 | `colorequal` | `sat_green 0.9`, `hue_green -22`, `bright_green 0.95`, `sat_yellow 1.05`, `hue_yellow -8`, `sat_orange 1.25`, `sat_red 1.15`, `sat_blue 0.82`, `sat_cyan 0.85` |
 | `colorbalancergb` | `shadows_C 0.014`, `shadows_H 220`, `midtones_C 0.012`, `midtones_H 58`, `highlights_C 0.01`, `highlights_H 70`, `contrast 0.15`, `vibrance 0.15` |
@@ -166,7 +166,7 @@ Abgeleitet aus in Lightroom bearbeiteten Fotos im Ordner `~/Downloads/Island JTC
 
 | Modul | Werte |
 |---|---|
-| `exposure` | Test 1.05 |
+| `exposure` | etwa 1.05 |
 | `sigmoid` | `middle_grey_contrast 1.95`, `contrast_skewness -0.1`, `display_black_target 0.15` |
 | `colorequal` | `sat_green 0.65`, `sat_yellow 0.75`, `sat_orange 0.9`, `sat_red 0.95`, `sat_blue 0.82`, `hue_blue -18`, `sat_cyan 0.95` |
 | `colorbalancergb` | `shadows_C 0.028`, `shadows_H 215`, `midtones_C 0.008`, `midtones_H 215`, `highlights_C 0.008`, `highlights_H 200`, `contrast 0.18` |
@@ -175,7 +175,7 @@ Abgeleitet aus in Lightroom bearbeiteten Fotos im Ordner `~/Downloads/Island JTC
 
 | Modul | Werte |
 |---|---|
-| `exposure` | Test 1.4 |
+| `exposure` | etwa 1.4 |
 | `sigmoid` | `middle_grey_contrast 1.85`, `contrast_skewness -0.2`, `display_black_target 0.02` |
 | `colorequal` | `sat_orange 1.35`, `sat_yellow 1.15`, `hue_yellow -15`, `sat_red 1.2`, `sat_blue 0.9` |
 | `colorbalancergb` | `shadows_C 0.022`, `shadows_H 260`, `midtones_C 0.028`, `midtones_H 50`, `highlights_C 0.06`, `highlights_H 62`, `contrast 0.18`, `vibrance 0.2` |
@@ -184,7 +184,7 @@ Abgeleitet aus in Lightroom bearbeiteten Fotos im Ordner `~/Downloads/Island JTC
 
 | Modul | Werte |
 |---|---|
-| `exposure` | Test 1.85 |
+| `exposure` | etwa 1.85 |
 | `sigmoid` | `middle_grey_contrast 1.7`, `contrast_skewness -0.2`, `display_black_target 0.08` |
 | `colorequal` | `sat_cyan 1.25`, `bright_cyan 1.05`, `sat_blue 1.05`, `hue_blue -8`, `sat_red 1.4`, `sat_orange 1.3`, `sat_green 0.7` |
 | `colorbalancergb` | `shadows_C 0.018`, `shadows_H 220`, `midtones_C 0.008`, `midtones_H 220`, `highlights_C 0.006`, `highlights_H 220`, `contrast 0.12`, `vibrance 0.18` |
