@@ -107,9 +107,7 @@ Wirkt das Bild schlechter als die Basis, nimm den Look zurück.
 
 ## Looks
 
-Die Looks sind eigene Annäherungen an die Bildsprache der Vorbilder, keine Kopien ihrer Presets.
-
-### `alpin`, Vorbild the-alpinists.ch
+### `alpin`
 
 Für Berge, Seen, Küste, Wald, goldene und blaue Stunde.
 
@@ -130,7 +128,7 @@ Für Berge, Seen, Küste, Wald, goldene und blaue Stunde.
 - Störender Dunst: `hazeremoval` mit `strength` 0.1 bis 0.2. Stimmungsnebel nie entfernen.
 - Schnee: heller belichten und `highlights_C` höchstens 0.008.
 
-### `urban`, Vorbild nicorauchenwald.com
+### `urban`
 
 Für Menschen, Stadt, Architektur, Autos, Sport, Details.
 
@@ -197,16 +195,9 @@ Nur bei starken Formen, Schnee, Gewitter oder auf Wunsch. Erst die Basis, dann `
 
 Landschaft und Natur: `alpin`. Menschen, Stadt, Technik: `urban`. Mischserie: ein Look für die ganze Serie, nach dem häufigsten Motiv. `sw` nie automatisch, höchstens vorschlagen. `herbst`, `petrol`, `goldlicht` und `klar` nur auf Wunsch oder als Vorschlag mit einem Vergleichsbild.
 
-### Referenzbilder
+### Vorbilder des Benutzers
 
-Nennt der Benutzer ein Vorbild, dessen Website **und** Social-Media-Profil (z.B. Instagram) ansehen, soweit ohne Anmeldung möglich. Bei Unsicherheit eines davon im Browser ansehen und nur Licht, Kontrast und Farbe vergleichen:
-
-- Goldene Stunde: https://the-alpinists.ch/assets/images/aletsch-glacier-hiker-aerial-hd.jpg
-- Herbst: https://the-alpinists.ch/assets/images/golden-larch-lake-reflection-hd.jpg
-- Blaue Stunde: https://the-alpinists.ch/assets/images/ridge-hiker-fog-dusk-hd.jpg
-- Küste, bedeckt: https://the-alpinists.ch/assets/images/sea-cliffs-atlantic.jpg
-- Schwarzweiss: https://the-alpinists.ch/assets/images/ski-tourers-bw.jpg
-- Urban: https://nicorauchenwald.com/collections/all
+Nennt der Benutzer ein Vorbild, dessen Website **und** Social-Media-Profil (z.B. Instagram) ansehen, soweit ohne Anmeldung möglich.
 
 ## Eigene oder gekaufte Presets
 
