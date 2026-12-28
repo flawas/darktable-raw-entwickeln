@@ -26,6 +26,7 @@ darktable entwickelt: von der Bestandsaufnahme bis zum fertigen JPEG.
 | `petrol` | blaugrüne Schatten, wenig Farbe | Gletscher, Nebel, Regen |
 | `goldlicht` | warmer Dunst, dunkler Vordergrund | tiefe Sonne |
 | `klar` | hell und luftig, türkis und rot | Eis, Wasser, Menschen |
+| `bergwald` | tiefes Petrol, blaugrüne Bäume, kühles Weiss | Wald, Bergstrassen, Schnee |
 | `sw` | Schwarzweiss | starke Formen, Gewitter |
 
 ## Voraussetzungen

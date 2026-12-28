@@ -1,6 +1,6 @@
 ---
 name: "raw-entwickeln"
-description: "Entwickelt Canon-RAWs (CR3, CR2, CRAW) über das darktable-MCP in den Looks Alpin, Urban, Herbst, Petrol, Goldlicht, Klar oder Schwarzweiss: Auswahl, Basis, Look, Kontrolle, Export. Bei «entwickle meine RAWs» oder «bearbeite meine Fotos»."
+description: "Entwickelt Canon-RAWs (CR3, CR2, CRAW) über das darktable-MCP in den Looks Alpin, Urban, Herbst, Petrol, Goldlicht, Klar, Bergwald oder Schwarzweiss: Auswahl, Basis, Look, Kontrolle, Export. Bei «entwickle meine RAWs» oder «bearbeite meine Fotos»."
 ---
 
 # RAW entwickeln mit darktable
@@ -14,7 +14,7 @@ Entwickle jedes RAW so, dass Licht und Motiv am besten zur Geltung kommen. Der L
 | Angabe | Standard, wenn nichts gesagt wird |
 |---|---|
 | Bilder: Ordner, Filmrolle oder Dateinamen | nachfragen, falls mehrere Filmrollen infrage kommen |
-| Look: `alpin`, `urban`, `herbst`, `petrol`, `goldlicht`, `klar`, `sw` oder `auto` | `auto`: pro Serie nach Motiv wählen |
+| Look: `alpin`, `urban`, `herbst`, `petrol`, `goldlicht`, `klar`, `bergwald`, `sw` oder `auto` | `auto`: pro Serie nach Motiv wählen |
 | Stärke: dezent, normal, kräftig | normal |
 | Auswahl: alle oder nur die besten | alle, nichts ablehnen |
 | Export | JPEG, Qualität 92, volle Auflösung, neuer Unterordner `Entwickelt` neben den RAWs |
@@ -187,13 +187,22 @@ Die Werte sind Startwerte. Bei trübem Licht, Gletschern oder Eis mit roten Jack
 | `colorequal` | `sat_cyan 1.25`, `bright_cyan 1.05`, `sat_blue 1.05`, `hue_blue -8`, `sat_red 1.4`, `sat_orange 1.3`, `sat_green 0.7` |
 | `colorbalancergb` | `shadows_C 0.018`, `shadows_H 220`, `midtones_C 0.008`, `midtones_H 220`, `highlights_C 0.006`, `highlights_H 220`, `contrast 0.12`, `vibrance 0.18` |
 
+**`bergwald`** – tiefe petrolfarbene Schatten, blaugrünes Nadelgrün mit olivgelbem Leuchten, gedämpftes Rostbraun, kühles sauberes Weiss, kräftiger Kontrast. Für Wald, Bergstrassen, Drohnenaufnahmen, Schnee und Nebel.
+
+| Modul | Werte |
+|---|---|
+| `exposure` | etwa 0.3 EV dunkler als neutral belichtet |
+| `sigmoid` | `middle_grey_contrast 2.0`, `contrast_skewness -0.15`, `display_black_target 0.05` |
+| `colorequal` | `sat_green 0.95`, `hue_green 28`, `bright_green 0.85`, `sat_yellow 1.1`, `hue_yellow 8`, `bright_yellow 1.05`, `sat_orange 0.8`, `sat_red 0.85`, `sat_cyan 1.1`, `sat_blue 0.75`, `hue_blue -22` |
+| `colorbalancergb` | `shadows_C 0.036`, `shadows_H 220`, `midtones_C 0.012`, `midtones_H 210`, `highlights_C 0.004`, `highlights_H 190`, `contrast 0.25`, `vibrance 0.2` |
+
 ### `sw`
 
 Nur bei starken Formen, Schnee, Gewitter oder auf Wunsch. Erst die Basis, dann `monochrome` mit `a 0`, `b 0`, `size 2`, `highlights 0.2` und `sigmoid` mit `middle_grey_contrast` 1.7 bis 1.9. Schnee hell mit Zeichnung, Himmel dunkel. `colorequal` und Farbtönung weglassen.
 
 ### `auto`
 
-Landschaft und Natur: `alpin`. Menschen, Stadt, Technik: `urban`. Mischserie: ein Look für die ganze Serie, nach dem häufigsten Motiv. `sw` nie automatisch, höchstens vorschlagen. `herbst`, `petrol`, `goldlicht` und `klar` nur auf Wunsch oder als Vorschlag mit einem Vergleichsbild.
+Landschaft und Natur: `alpin`. Menschen, Stadt, Technik: `urban`. Mischserie: ein Look für die ganze Serie, nach dem häufigsten Motiv. `sw` nie automatisch, höchstens vorschlagen. `herbst`, `petrol`, `goldlicht`, `klar` und `bergwald` nur auf Wunsch oder als Vorschlag mit einem Vergleichsbild.
 
 ### Vorbilder des Benutzers
 
